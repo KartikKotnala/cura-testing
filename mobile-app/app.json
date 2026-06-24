@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "AI Mobile App",
+    "slug": "ai-mobile-app",
+    "version": "1.0.0",
+    "scheme": "aimobile",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ]
+  }
+}
